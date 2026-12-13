@@ -1,0 +1,15 @@
+# Superstore Sales Performance — Business Insights
+
+1. **Category Performance:** Technology generates the highest sales among the three product categories, followed by Furniture and Office Supplies.
+
+2. **Regional Performance:** The West region records the highest sales, followed by the East, Central, and South regions.
+
+3. **Customer Segments:** The Consumer segment contributes the largest share of sales (approximately 50.56%), followed by Corporate (30.74%) and Home Office (18.7%).
+
+4. **Sub-Category Profitability:** Copiers show the highest profit among the visible sub-categories in the dashboard. Further review of the remaining sub-categories can help identify lower-profit areas.
+
+5. **Sales Trend:** The chart shows an overall increase in sales from 2014 to 2017, with a particularly strong rise in 2016 and 2017.
+
+## Conclusion
+
+The dashboard highlights differences in sales performance across product categories, regions, and customer segments. These insights can help businesses understand sales contributions and identify areas for further investigation.
